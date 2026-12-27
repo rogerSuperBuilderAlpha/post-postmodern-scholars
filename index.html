@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post-Postmodernism & Metamodernism Scholars</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+.tabs { display: flex; margin-bottom: 20px; }
+.tab { padding: 10px 20px; cursor: pointer; background: #ddd; border: 1px solid #ccc; margin-right: 5px; }
+.tab.active { background: #4A90E2; color: white; }
+.content { display: none; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.content.active { display: block; }
+h1 { text-align: center; color: #333; }
+h2 { color: #4A90E2; border-bottom: 2px solid #4A90E2; }
+ul { line-height: 1.6; }
+.visual { font-family: monospace; white-space: pre; background: #f9f9f9; padding: 15px; border-radius: 5px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<h1>Post-Postmodernism & Metamodernism Scholars</h1>
+<div class="tabs">
+  <div class="tab active" onclick="showTab('text')">Text List</div>
+  <div class="tab" onclick="showTab('graph')">Graphical View</div>
+</div>
+<div id="text" class="content active">
+  <h2>Metamodernism</h2>
+  <ul>
+    <li><strong>Timotheus Vermeulen & Robin van den Akker</strong> — Notes on Metamodernism (2010); oscillation between modern/postmodern</li>
+    <li><strong>Alison Gibbons</strong> — co-editor of 2017 volume</li>
+    <li><strong>Jason Ānanda Josephson Storm</strong> — Metamodernism: The Future of Theory (2021)</li>
+    <li><strong>Hanzi Freinacht</strong> (Friis & Görtz) — political/developmental</li>
+    <li><strong>Brendan Graham Dempsey</strong> — synthesizer</li>
+    <li><strong>Luke Turner</strong> — Metamodernist Manifesto (2011)</li>
+    <li>Greg Dember, Linda Ceriello, Alexandra Dumitrescu</li>
+  </ul>
+  <h2>Other Post-Postmodern Frameworks</h2>
+  <ul>
+    <li><strong>Raoul Eshelman</strong> — Performatism</li>
+    <li><strong>Alan Kirby</strong> — Digimodernism / Pseudo-modernism</li>
+    <li><strong>Jeffrey T. Nealon</strong> — Post-Postmodernism (intensification)</li>
+    <li><strong>Gilles Lipovetsky</strong> — Hypermodernism</li>
+    <li><strong>Nicolas Bourriaud</strong> — Altermodernism</li>
+    <li><strong>Mikhail Epstein</strong> — Trans-postmodernism</li>
+    <li><strong>Tom Turner</strong>, Robert Samuels, Christian Moraru, Ihab Hassan</li>
+  </ul>
+  <h2>Critiques / Going Past Metamodernism</h2>
+  <ul>
+    <li><strong>Brent Cooper</strong> — Beyond Metamodernism (abstraction)</li>
+    <li><strong>Martin Paul Eve</strong> — philosophical critiques</li>
+    <li><strong>Samuel Ludford</strong> — Against Metamodernism</li>
+    <li>Andrea Bardin & Marco Ferrari — materialist extension</li>
+    <li>Ad Fontes symposium contributors</li>
+  </ul>
+  <h2>Literary Exemplars</h2>
+  <ul>
+    <li>David Foster Wallace, Jonathan Franzen, and others linked to new sincerity</li>
+  </ul>
+</div>
+<div id="graph" class="content">
+  <h2>Graphical Overview</h2>
+  <div class="visual">
+Post-Postmodernism & Metamodernism
+├── Metamodernism
+│   ├── Vermeulen & van den Akker (oscillation)
+│   ├── Storm (process ontology)
+│   ├── Freinacht (politics)
+│   ├── Dempsey (synthesis)
+│   └── Turner (manifesto)
+├── Other Frameworks
+│   ├── Eshelman (Performatism)
+│   ├── Kirby (Digimodernism)
+│   ├── Nealon (intensification)
+│   ├── Lipovetsky (Hypermodernism)
+│   └── Bourriaud (Altermodernism)
+└── Critiques / Beyond
+    ├── Cooper (further abstraction)
+    ├── Eve (philosophical critique)
+    ├── Ludford (explanatory limits)
+    └── Bardin & Ferrari (materialist)
+  </div>
+  <p>Switch tabs to view the detailed text list.</p>
+</div>
+<script>
+function showTab(tabId) {
+  document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
